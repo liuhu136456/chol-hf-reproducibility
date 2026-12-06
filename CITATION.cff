@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If you use this archive, cite the associated article and this software release."
+type: software
+title: "Reproducibility archive for jointly high hypoxia- and ferroptosis-related transcription in cholangiocarcinoma"
+version: 1.0.0
+date-released: 2026-12-06
+license: MIT
+authors:
+  - family-names: Liu
+    given-names: Hu
+  - family-names: Zhao
+    given-names: Xiangning
+  - family-names: Yang
+    given-names: Lixue
+  - family-names: Le
+    given-names: Yi
+  - family-names: An
+    given-names: Liang
+  - family-names: Zhang
+    given-names: Yangfan
+  - family-names: Xue
+    given-names: Hui
+abstract: "Curated R analysis code, final gene sets, sample mappings, patient-level scores and model outputs for a multi-cohort and single-cell study of jointly high hypoxia- and ferroptosis-related transcription in cholangiocarcinoma."
+keywords:
+  - cholangiocarcinoma
+  - hypoxia
+  - ferroptosis
+  - reproducibility
+  - single-cell RNA sequencing

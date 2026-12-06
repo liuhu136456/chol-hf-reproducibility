@@ -1,0 +1,15 @@
+"item","value"
+"Original core genes",143
+"Final core genes",142
+"Hypoxia genes",200
+"Original core-hypoxia overlap",10
+"Final core-hypoxia overlap",10
+"Original core + hypoxia union",333
+"Final genes represented in local FerrDb export",103
+"Final genes absent from local FerrDb export",39
+"FerrDb genes with both driver and suppressor records",406
+"Final genes with dual driver/suppressor records",34
+"Original pro anchor genes",14
+"Revised pro anchor genes after ACSL3 removal",13
+"Defense anchor genes",12
+"KEGG ferroptosis genes",42

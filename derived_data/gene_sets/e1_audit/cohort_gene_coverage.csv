@@ -1,0 +1,4 @@
+"cohort","n","pro14_matched","pro13_matched","defense12_matched","acsl3_matched","fs142_matched","fs_without_anchor_matched","missing_pro14","missing_defense12"
+"ICGC",118,13,12,12,1,135,110,"CARS1",""
+"EMTAB",76,13,12,12,1,138,113,"CARS1",""
+"TCGA",35,14,13,12,1,142,116,"",""

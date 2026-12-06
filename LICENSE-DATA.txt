@@ -1,0 +1,8 @@
+Derived tabular data and documentation are licensed under the Creative
+Commons Attribution 4.0 International License (CC BY 4.0).
+
+License text: https://creativecommons.org/licenses/by/4.0/legalcode
+
+The original ICGC, ArrayExpress/EBI, TCGA/GDC, GEO, Human Protein Atlas,
+GDSC, MSigDB and FerrDb materials remain subject to the terms of their source
+repositories and are not re-licensed by this archive.

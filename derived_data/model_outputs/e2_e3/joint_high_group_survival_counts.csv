@@ -1,0 +1,7 @@
+cohort,joint_group,n,events,early_events,late_events
+EMTAB,HS-low/FS-low,26,18.0,4,14
+EMTAB,HS-high/FS-high,25,16.0,12,4
+ICGC,HS-low/FS-low,36,19.0,12,7
+ICGC,HS-high/FS-high,36,24.0,21,1
+TCGA,HS-low/FS-low,11,5.0,1,4
+TCGA,HS-high/FS-high,12,5.0,4,1

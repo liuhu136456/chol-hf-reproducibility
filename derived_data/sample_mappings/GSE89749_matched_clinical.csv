@@ -1,0 +1,119 @@
+Sample ID,Type (Fluke-Pos/Fluke-Neg),Country,Sex,Age at surgery,Anatomical subtype,Primary Sclerosing cholangitis,HBV,HCV,Histology,TNM staging,Stage,Vital state (1=Dead),Overall survival (days),Whole Genome sequencing,Targeted Sequencing,Exome sequencing (Nakamura H. et.al. Nat. Genet. 2015),SNP array,Gene expression profiling,DNA methylation profiling,Cluster,Expanded cluster
+CCA_BR_1,Fluke-Neg,Brazil,M,53,Intrahepatic,No,Negative,Negative,Moderate,T3NxMx,N/A,1,26,No,Yes,No,Yes,Yes,Yes,4,4
+CCA_BR_2,Fluke-Neg,Brazil,F,49,Intrahepatic,No,Negative,Negative,Moderate,T3N0M1,IVB,1,566,No,Yes,No,Yes,Yes,Yes,4,4
+CCA_FR_1,Fluke-Neg,France,F,49,Intrahepatic,No,Negative,Negative,Poor,T1NxM0,N/A,0,2044,No,Yes,No,Yes,Yes,Yes,4,4
+CCA_FR_2,Fluke-Neg,France,M,78,Intrahepatic,No,Negative,Negative,Moderate,T3NxM0,N/A,0,328,No,Yes,No,Yes,Yes,Yes,4,4
+CCA_FR_3,Fluke-Neg,France,F,60,Intrahepatic,No,Negative,Negative,Poor,T3NxM0,N/A,0,280,No,Yes,No,Yes,Yes,Yes,1,1
+CCA_FR_4,Fluke-Neg,France,M,75,Intrahepatic,No,Negative,Negative,Poor,T3N1M0,IVA,1,158,No,Yes,No,Yes,Yes,Yes,4,4
+CCA_FR_7,Fluke-Neg,France,F,77,Intrahepatic,No,Negative,Negative,Well,T3N1M0,IVA,0,248,No,Yes,No,Yes,Yes,Yes,4,4
+CCA_FR_8,Fluke-Neg,France,F,73,Intrahepatic,No,Negative,Negative,Moderate,T3NxM0,N/A,0,2225,No,Yes,No,Yes,Yes,Yes,4,4
+CCA_FR_9,Fluke-Neg,France,M,62,Intrahepatic,No,Negative,Negative,Moderate,T4NxM0,IVA,0,1689,No,Yes,No,Yes,Yes,Yes,4,4
+CCA_FR_10,Fluke-Neg,France,M,29,Intrahepatic,Yes,Negative,Negative,Well,T3N1M0,IVA,0,3217,No,Yes,No,Yes,Yes,Yes,3,3
+CCA_FR_11,Fluke-Neg,France,M,45,Intrahepatic,No,Negative,Negative,Well,T2N0M0,II,0,3114,No,Yes,No,Yes,Yes,Yes,4,4
+CCA_FR_12,Fluke-Neg,France,F,43,Intrahepatic,No,Negative,Negative,Moderate,T4NxM0,IVA,0,267,No,Yes,No,Yes,Yes,Yes,4,4
+CCA_FR_13,Fluke-Neg,France,M,51,Intrahepatic,No,Negative,Negative,Moderate,T3NxM0,N/A,1,1401,No,Yes,No,Yes,Yes,Yes,4,4
+CCA_FR_14,Fluke-Neg,France,F,52,Intrahepatic,No,Negative,Positive,Well,T3NxM0,N/A,0,219,No,Yes,No,Yes,Yes,Yes,2,2
+CCA_FR_15,Fluke-Neg,France,M,56,Intrahepatic,No,Negative,Negative,Well,T4N0M0,IVA,0,1531,No,Yes,No,Yes,Yes,Yes,4,4
+CCA_FR_16,Fluke-Neg,France,F,78,Intrahepatic,No,Negative,Negative,Moderate,T3NxM0,N/A,0,19,No,Yes,No,Yes,Yes,Yes,3,3
+CCA_KR_2,Fluke-Neg,Korea,M,70,Intrahepatic,No,Negative,Negative,Moderate,T2bN0,N/A,1,777,No,Yes,No,Yes,Yes,Yes,4,4
+CCA_RO_2,Fluke-Neg,Romania,F,49,Perihilar,No,Negative,Negative,N/A,T2N0M1,IV,1,603,Yes,No,No,Yes,Yes,Yes,1,1
+CCA_RO_3,Fluke-Neg,Romania,M,46,Perihilar,No,Negative,Negative,Moderate-Poor,T3N1M0,IIB,1,93,Yes,No,No,Yes,Yes,Yes,2,2
+CCA_RO_4,Fluke-Neg,Romania,F,53,Intrahepatic,No,N/A,N/A,N/A,N/A,N/A,1,N/A,Yes,No,No,Yes,Yes,Yes,2,2
+CCA_RO_5,Fluke-Neg,Romania,F,69,Intrahepatic,No,Negative,Negative,Well,N/A,N/A,1,9,Yes,No,No,Yes,Yes,Yes,4,4
+CCA_RO_6,Fluke-Neg,Romania,M,N/A,Intrahepatic,No,N/A,N/A,N/A,N/A,N/A,1,N/A,Yes,No,No,Yes,Yes,Yes,4,4
+CCA_RO_7,Fluke-Neg,Romania,M,68,Distal,No,Negative,Negative,Well,T1N1M0,IA,1,2304,Yes,No,No,Yes,Yes,Yes,2,2
+CCA_RO_10,Fluke-Neg,Romania,F,61.482191780000001,Intrahepatic,No,Negative,Negative,poor,T3N0M0,III,0,848,No,Yes,No,Yes,Yes,Yes,4,4
+CCA_RO_15,Fluke-Neg,Romania,F,61,Perihilar,No,Negative,Negative,Well-Moderate,T3N0M0,IIIA,0,1722,No,Yes,No,Yes,Yes,Yes,4,4
+CCA_RO_19,Fluke-Neg,Romania,F,65.786301370000004,Intrahepatic,No,Negative,Negative,Moderate,T1NXM0,N/A,1,539,No,Yes,No,Yes,Yes,Yes,2,2
+CCA_RO_23,Fluke-Neg,Romania,F,53,Perihilar,No,Negative,Negative,Well,T4N1M0,III,1,301,No,Yes,No,Yes,Yes,Yes,2,2
+CCA_RO_25,Fluke-Neg,Romania,M,77.682191779999997,Intrahepatic,No,Negative,Positive,Well,T3NXM0,N/A,1,362,No,Yes,No,Yes,Yes,Yes,3,3
+CCA_RO_29,Fluke-Neg,Romania,M,72,Perihilar,No,Negative,Negative,Well,T2N0M0,II,1,1210,No,Yes,No,Yes,Yes,Yes,2,2
+CCA_RO_31,Fluke-Neg,Romania,M,58,Distal,No,Negative,Negative,Well,T1N1M0,IIB,1,735,No,Yes,No,Yes,Yes,Yes,2,2
+CCA_RO_35,Fluke-Neg,Romania,M,62.128767119999999,Intrahepatic,No,Negative,Negative,Moderate,T2bNxM0,N/A,1,472,No,Yes,No,Yes,Yes,Yes,2,2
+CCA_RO_38,Fluke-Neg,Romania,F,44,Intrahepatic,No,Negative,Negative,Moderate,T2bN1M0,IVA,1,575,No,Yes,No,Yes,Yes,Yes,4,4
+CCA_RO_42,Fluke-Neg,Romania,M,70,Distal,No,Negative,Negative,Moderate,T3N0M0,IIA,1,1500,No,No,No,No,Yes,Yes,N/A,2
+CCA_RO_43,Fluke-Neg,Romania,M,40,Intrahepatic,Yes,N/A,N/A,Well,T3N2M0,IVA,1,210,No,No,No,No,Yes,Yes,N/A,N/A
+CCA_RO_45,Fluke-Neg,Romania,M,69,Intrahepatic,No,N/A,N/A,Well,NA,NA,1,276,No,No,No,No,Yes,Yes,N/A,N/A
+CCA_RO_46,Fluke-Neg,Romania,M,69,Distal,No,Negative,Negative,Well,T3N1M0,IIB,1,419,No,No,No,No,Yes,Yes,N/A,2
+CCA_SG_1,Fluke-Neg,Singapore,F,73,Intrahepatic,No,Positive,Negative,Moderate,T3N0M0,III,0,232,Yes,No,No,Yes,Yes,Yes,2,2
+CCA_SG_2,Fluke-Neg,Singapore,F,67,Intrahepatic,No,Positive,Negative,Moderate,T1N1M0,IVA,0,1154,Yes,No,No,Yes,Yes,Yes,4,4
+CCA_SG_3,Fluke-Neg,Singapore,F,51,Intrahepatic,No,Negative,Negative,Moderate,T1N0M0,I,0,858,Yes,No,No,Yes,Yes,Yes,4,4
+CCA_SG_4,Fluke-Neg,Singapore,M,61,Intrahepatic,No,Positive,Negative,Well,T1N0M0,I,0,2848,Yes,No,No,Yes,Yes,Yes,4,4
+CCA_SG_5,Fluke-Neg,Singapore,F,78,Intrahepatic,No,Negative,Negative,Moderate,T1N1M0,IVA,0,523,Yes,No,No,Yes,Yes,Yes,2,2
+CCA_SG_6,Fluke-Neg,Singapore,M,51,Intrahepatic,No,Negative,Negative,Moderate,T1N0M0,I,1,1381,Yes,No,No,Yes,Yes,Yes,4,4
+CCA_SG_7,Fluke-Neg,Singapore,M,68,Extrahepatic,No,Negative,Negative,Moderate-Poor,T1N0M0,I,0,898,Yes,No,No,Yes,Yes,Yes,2,2
+CCA_SG_8,Fluke-Neg,Singapore,M,57,Intrahepatic,No,Positive,Negative,Poor,T1N0M0,I,0,2150,Yes,No,No,Yes,Yes,Yes,3,3
+CCA_SG_9,Fluke-Neg,Singapore,F,60,Intrahepatic,No,Negative,Negative,Moderate,T1N0M1,IVB,1,91,Yes,No,No,Yes,Yes,Yes,4,4
+CCA_SG_10,Fluke-Neg,Singapore,M,74,Intrahepatic,No,Negative,Negative,Moderate,T1N0M0,I,0,841,Yes,No,No,Yes,Yes,Yes,4,4
+CCA_SG_11,Fluke-Neg,Singapore,F,69,Intrahepatic,No,Negative,Negative,Moderate,T2aN1M0,IVA,0,517,Yes,No,No,Yes,Yes,Yes,4,4
+CCA_SG_12,Fluke-Neg,Singapore,F,61,Intrahepatic,No,Positive,Negative,Moderate,T1N0M0,I,0,1540,Yes,No,No,Yes,Yes,Yes,4,4
+CCA_SG_13,Fluke-Neg,Singapore,M,60,Intrahepatic,No,N/A,N/A,Well,T1N0M0,I,0,982,Yes,No,No,Yes,Yes,Yes,2,2
+CCA_SG_14,Fluke-Neg,Singapore,F,61,Intrahepatic,No,Negative,Negative,Well,N/A,N/A,0,1114,Yes,No,No,Yes,Yes,Yes,2,2
+CCA_SG_15,Fluke-Neg,Singapore,M,53,Intrahepatic,No,No record,No record,Well,T3N0M0,III,0,990,Yes,No,No,Yes,Yes,Yes,4,4
+CCA_SG_16,Fluke-Neg,Singapore,M,55,Intrahepatic,No,Positive,Negative,Moderate,T3N0M0,III,0,867,Yes,No,No,Yes,Yes,Yes,4,4
+CCA_SG_17,Fluke-Neg,Singapore,F,77,Intrahepatic,No,N/A,N/A,N/A,T2bN1M0,IVA,1,540,Yes,No,No,Yes,Yes,Yes,3,3
+CCA_SG_18,Fluke-Neg,Singapore,F,71,Extrahepatic,No,Negative,Negative,Well,T3N0M0,IIA,0,129,Yes,No,No,Yes,Yes,Yes,2,2
+CCA_SG_19,Fluke-Neg,Singapore,M,75,Intrahepatic,No,Negative,Negative,Moderate,T1aN0M0,II,0,554,Yes,No,No,Yes,Yes,Yes,4,4
+CCA_SG_20,Fluke-Neg,Singapore,M,56,Intrahepatic,No,Negative,Negative,Well,T1N0M0,I,0,381,Yes,No,No,Yes,Yes,Yes,4,4
+CCA_SG_21,Fluke-Neg,Singapore,F,55,Intrahepatic,No,Positive,Positive,Moderate,T4N0M0,IVA,0,1262,No,Yes,No,Yes,Yes,Yes,4,4
+CCA_SG_24,Fluke-Neg,Singapore,F,45,Perihilar,No,Negative,Negative,Moderate,T4N1M0,IVA,1,528,No,Yes,No,Yes,Yes,Yes,2,2
+CCA_SG_25,Fluke-Neg,Singapore,F,74,Intrahepatic,No,Negative,Negative,Poor,T1N0M0,I,0,1129,No,Yes,No,Yes,Yes,Yes,4,4
+CCA_SG_29,Fluke-Neg,Singapore,F,39,Intrahepatic,No,Negative,N/A,Poor,T1N0M0,I,0,406,No,Yes,No,Yes,Yes,Yes,3,3
+CCA_SG_34,Fluke-Neg,Singapore,M,35,Perihilar,No,N/A,N/A,TBA,T3N0M0,III,0,624,No,Yes,No,Yes,Yes,Yes,4,4
+CCA_SG_48,Fluke-Neg,Singapore,F,77,Perihilar,No,N/A,N/A,N/A,TxN1Mx,N/A,0,74,No,No,No,No,Yes,Yes,N/A,2
+CCA_SG_49,Fluke-Neg,Singapore,M,49,Perihilar,Yes,N/A,Negative,Moderate,T2bN0M0,II,0,1989,No,No,No,No,Yes,Yes,N/A,4
+CCA_SG_50,Fluke-Neg,Singapore,M,32,Intrahepatic,No,Negative,Negative,Poor,T2bN1M1,IVB,1,341,No,No,No,No,Yes,Yes,N/A,4
+CCA_SG_51,Fluke-Neg,Singapore,M,63,Intrahepatic,No,Negative,Negative,Moderate,T2aN0M0,II,0,415,No,No,No,No,Yes,Yes,N/A,N/A
+CCA_SG_52,Fluke-Neg,Singapore,F,26,Intrahepatic,No,Negative,Negative,Moderate,T2bN0M0,II,0,348,No,No,No,No,Yes,Yes,N/A,N/A
+CCA_SG_54,Fluke-Neg,Singapore,F,60,Intrahepatic,No,N/A,N/A,Moderate,T3N1M1,IVB,0,232,No,No,No,No,Yes,Yes,N/A,4
+CCA_TH_1,Fluke-Pos,Thailand,F,49,Intrahepatic,No,Positive,Negative,Moderate,T3N0M0,III,1,167,Yes,No,No,Yes,Yes,Yes,1,1
+CCA_TH_2,Fluke-Pos,Thailand,M,46,Perihilar,No,N/A,N/A,Well,T3N0M0,IIIA,1,625,Yes,No,No,Yes,Yes,Yes,2,2
+CCA_TH_3,Fluke-Pos,Thailand,F,76,Perihilar,No,N/A,N/A,Well,T3N0M0,IIIA,1,440,Yes,No,No,Yes,Yes,Yes,2,2
+CCA_TH_4,Fluke-Pos,Thailand,M,53,Perihilar,No,N/A,N/A,Well,T3N1M1,IVB,1,30,Yes,No,No,No,Yes,Yes,N/A,N/A
+CCA_TH_5,Fluke-Pos,Thailand,M,60,Perihilar,No,N/A,N/A,Papillary carcinoma,T4N0M0,IVA,1,360,Yes,No,No,Yes,Yes,Yes,1,1
+CCA_TH_6,Fluke-Pos,Thailand,F,51,Intrahepatic,No,Negative,Negative,Well,T3N1M0,IVA,1,154,Yes,No,No,No,Yes,Yes,N/A,N/A
+CCA_TH_7,Fluke-Pos,Thailand,M,61,Perihilar,No,Negative,Negative,Papillary carcinoma,T3N0M0,IIIB,1,456,Yes,No,No,Yes,Yes,Yes,2,2
+CCA_TH_8,Fluke-Pos,Thailand,F,53,Intrahepatic,No,Negative,Negative,Well,T3N0M0,III,1,266,Yes,No,No,Yes,Yes,Yes,2,2
+CCA_TH_9,Fluke-Pos,Thailand,M,48,Intrahepatic,No,Negative,Negative,Well,T3N0M0,III,0,373,Yes,No,No,No,Yes,Yes,N/A,N/A
+CCA_TH_10,Fluke-Pos,Thailand,F,69,Intrahepatic,No,N/A,N/A,N/A,T3N1M0,IVA,0,1168,Yes,No,No,Yes,Yes,Yes,1,1
+CCA_TH_11,Fluke-Pos,Thailand,F,79,Intrahepatic,No,N/A,N/A,Well,T4N0M0,IVA,1,228,Yes,No,No,Yes,Yes,Yes,1,1
+CCA_TH_12,Fluke-Pos,Thailand,M,52,Perihilar,No,N/A,N/A,Well,T2aN1M0,IIIB,1,307,Yes,No,No,No,Yes,Yes,N/A,N/A
+CCA_TH_13,Fluke-Pos,Thailand,M,57,Perihilar,No,N/A,N/A,Papillary carcinoma,T3N0M0,IIIA,0,1027,Yes,No,No,Yes,Yes,Yes,1,1
+CCA_TH_15,Fluke-Pos,Thailand,M,37,Perihilar,No,Negative,Negative,Papillary carcinoma,T4N1M0,IIIA,1,475,Yes,No,No,Yes,Yes,Yes,2,2
+CCA_TH_16,Fluke-Pos,Thailand,F,61,Intrahepatic,No,Positive,Negative,Well,T3N0M0,III,1,149,Yes,No,No,Yes,Yes,No,N/A,N/A
+CCA_TH_17,Fluke-Pos,Thailand,M,66,Intrahepatic,No,Negative,Negative,Well,T3N0M0,III,1,64,Yes,No,No,Yes,Yes,Yes,1,1
+CCA_TH_18,Fluke-Pos,Thailand,M,56,Intrahepatic,No,N/A,N/A,Well,T4N1M0,IVA,1,157,Yes,No,No,Yes,Yes,Yes,1,1
+CCA_TH_19,Fluke-Pos,Thailand,F,65,Intrahepatic,No,N/A,N/A,Papillary carcinoma,T3N0M0,III,1,177,Yes,No,No,Yes,Yes,Yes,1,1
+CCA_TH_20,Fluke-Pos,Thailand,M,63,Intrahepatic,No,N/A,N/A,Papillary carcinoma,T4N1M0,IVA,1,557,Yes,No,No,Yes,Yes,Yes,1,1
+CCA_TH_21,Fluke-Pos,Thailand,F,40,Intrahepatic,No,Negative,Negative,Papillary carcinoma,T1N0M0,I,0,2255,Yes,No,No,Yes,Yes,No,2,2
+CCA_TH_22,Fluke-Pos,Thailand,F,56,Intrahepatic,No,Negative,Negative,Papillary carcinoma,T2N0M0,II,0,2099,Yes,No,No,Yes,Yes,Yes,1,1
+CCA_TH_23,Fluke-Pos,Thailand,F,56,Perihilar,No,N/A,N/A,Papillary carcinoma,T1N0M0,I,1,1760,No,Yes,No,Yes,Yes,Yes,2,2
+CCA_TH_27,Fluke-Pos,Thailand,F,72,Intrahepatic,No,Negative,Negative,Poor,T3N1M0,IVA,1,1119,No,Yes,No,Yes,Yes,Yes,4,4
+CCA_TH_28,Fluke-Pos,Thailand,F,52,Intrahepatic,No,Negative,Negative,Well,T3N1M0,IVA,1,945,No,Yes,No,Yes,Yes,Yes,3,3
+CCA_TH_31,Fluke-Pos,Thailand,M,55,Intrahepatic,No,Negative,Negative,Well,T4N0M0,IVA,1,154,No,Yes,No,Yes,Yes,Yes,1,1
+CCA_TH_32,Fluke-Pos,Thailand,M,50,Perihilar,No,N/A,N/A,Papillary carcinoma,T2bN1M0,IIIB,1,377,No,Yes,No,Yes,Yes,No,N/A,N/A
+CCA_TH_35,Fluke-Pos,Thailand,M,76,Perihilar,No,N/A,N/A,Papillary carcinoma,T4N1M1,IVB,1,3,No,Yes,No,Yes,Yes,No,N/A,N/A
+CCA_TH_43,Fluke-Pos,Thailand,F,38,Intrahepatic,No,N/A,N/A,Well,T2bN1M0,IVA,1,559,No,Yes,No,Yes,Yes,Yes,1,1
+CCA_TH_44,Fluke-Pos,Thailand,M,64,Perihilar,No,N/A,N/A,Papillary carcinoma,T3N0M1,IVB,1,256,No,Yes,No,Yes,Yes,Yes,1,1
+CCA_TH_47,Fluke-Pos,Thailand,M,66,Perihilar,No,N/A,N/A,Papillary carcinoma,TisN0m0,0,0,1714,No,Yes,No,Yes,Yes,Yes,1,1
+CCA_TH_50,Fluke-Pos,Thailand,M,60,Perihilar,No,N/A,N/A,Papillary carcinoma,T3N0M0,IIIA,0,1681,No,Yes,No,Yes,Yes,Yes,1,1
+CCA_TH_55,Fluke-Pos,Thailand,M,73,Intrahepatic,No,Negative,Negative,Well,T3N0M0,III,1,82,No,Yes,No,Yes,Yes,Yes,1,1
+CCA_TH_56,Fluke-Pos,Thailand,M,56,Intrahepatic,No,Negative,Negative,Well,T2bN0M0,II,1,785,No,Yes,No,No,Yes,No,N/A,N/A
+CCA_TH_59,Fluke-Pos,Thailand,M,47,Intrahepatic,No,N/A,N/A,Papillary carcinoma,T3N0M0,III,1,384,No,Yes,No,Yes,Yes,Yes,1,1
+CCA_TH_65,Fluke-Pos,Thailand,M,42,Intrahepatic,No,N/A,N/A,Papillary carcinoma,T3N1M0,IVA,1,278,No,Yes,No,Yes,Yes,Yes,1,1
+CCA_TH_69,Fluke-Pos,Thailand,F,48,Intrahepatic,No,N/A,N/A,Papillary carcinoma,T2bN0M0,II,0,1111,No,Yes,No,Yes,Yes,Yes,4,4
+CCA_TH_70,Fluke-Pos,Thailand,F,49,Intrahepatic,No,N/A,N/A,Papillary carcinoma,T3N1M0,IVA,1,115,No,Yes,No,Yes,Yes,No,N/A,N/A
+CCA_TH_72,Fluke-Pos,Thailand,M,66,Perihilar,No,N/A,N/A,Well,T2aN0M0,II,0,1091,No,Yes,No,Yes,Yes,Yes,1,1
+CCA_TH_75,Fluke-Pos,Thailand,M,52,Intrahepatic,No,N/A,N/A,Papillary carcinoma,T3N0M0,III,0,1037,No,Yes,No,Yes,Yes,Yes,2,2
+CCA_TH_76,Fluke-Pos,Thailand,M,73,Intrahepatic,No,N/A,N/A,Papillary carcinoma,T2aN0M0,II,1,542,No,Yes,No,Yes,Yes,No,N/A,N/A
+CCA_TH_79,Fluke-Pos,Thailand,M,64,Intrahepatic,No,N/A,N/A,Well,T3N1M0,IVA,1,505,No,Yes,No,Yes,Yes,Yes,2,2
+CCA_TH_81,Fluke-Pos,Thailand,M,49,Perihilar,No,N/A,N/A,Well,T4N0M1,IVB,1,577,No,Yes,No,Yes,Yes,Yes,1,1
+CCA_TH_85,Fluke-Pos,Thailand,F,52,Intrahepatic,No,N/A,N/A,Well,T2aN0M0,II,0,916,No,Yes,No,Yes,Yes,Yes,1,1
+CCA_TH_88,Fluke-Pos,Thailand,M,64,Intrahepatic,No,N/A,N/A,Adenosquamous carcinoma,T3N0M0,III,1,457,No,Yes,No,Yes,Yes,No,N/A,N/A
+CCA_TH_89,Fluke-Pos,Thailand,F,66,Intrahepatic,No,N/A,N/A,Moderate,T3N1M0,IVA,1,109,No,Yes,No,Yes,Yes,No,N/A,N/A
+CCA_TH_114,Fluke-Pos,Thailand,F,49,Perihilar,No,N/A,N/A,Well,T2bN1M0,IIIB,1,251,No,Yes,No,No,Yes,Yes,N/A,N/A
+CCA_TH_121,Fluke-Pos,Thailand,M,70,Intrahepatic,No,Negative,Negative,Well,T4NXM0,IVA,1,210,No,Yes,No,Yes,Yes,Yes,1,1
+CCA_TH_122,Fluke-Pos,Thailand,M,50,Intrahepatic,No,Negative,Negative,Papillary carcinoma,T3N1M0,IVA,1,180,No,Yes,No,Yes,Yes,Yes,1,1
+CCA_TH_127,Fluke-Pos,Thailand,F,51,Perihilar,No,Negative,Negative,Well,T4N0M0,IVA,1,609,No,Yes,No,Yes,Yes,Yes,1,1
+CCA_TH_128,Fluke-Pos,Thailand,M,55,Perihilar,No,Negative,Negative,Well,T4N0M0,IVA,1,340,No,Yes,No,Yes,Yes,Yes,1,1
+CCA_TH_130,Fluke-Pos,Thailand,M,51,Perihilar,No,N/A,N/A,Papillary carcinoma,N/A,N/A,N/A,N/A,No,No,No,No,Yes,Yes,N/A,1

@@ -1,0 +1,9 @@
+Cohort,N,Events,Model,HR (95% CI),P
+ICGC,115,64,HF + ESTIMATE stromal,1.48 (1.11-1.98),0.008
+ICGC,115,64,HF + MCP fibroblast,1.40 (1.03-1.89),0.031
+EMTAB,76,51,HF + ESTIMATE stromal,1.28 (0.93-1.75),0.129
+EMTAB,76,51,HF + MCP fibroblast,1.26 (0.92-1.71),0.147
+TCGA,35,18,HF + ESTIMATE stromal,1.79 (0.88-3.63),0.110
+TCGA,35,18,HF + MCP fibroblast,1.98 (0.97-4.07),0.062
+Pooled,NA,NA,HF + ESTIMATE stromal,1.41 (1.15-1.73),<0.001
+Pooled,NA,NA,HF + MCP fibroblast,1.37 (1.11-1.69),0.003

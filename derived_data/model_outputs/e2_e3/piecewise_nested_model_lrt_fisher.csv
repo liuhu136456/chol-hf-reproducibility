@@ -1,0 +1,3 @@
+"comparison","cohorts","fisher_chisq","df","p_value"
+"FS vs HS+FS (HS added to FS)",3,20.4077747873294,6,0.00234240261643114
+"HS vs HS+FS (FS added to HS)",3,8.83795789925217,6,0.182898387658733

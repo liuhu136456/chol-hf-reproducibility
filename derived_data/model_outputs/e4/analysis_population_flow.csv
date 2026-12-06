@@ -1,0 +1,37 @@
+"cohort","exposure_id","adjustment","source_tumor_samples","survival_complete","exposure_complete","complete_case_n","complete_case_events","excluded_for_complete_case"
+"ICGC","joint_high","Clinical",118,115,72,69,41,49
+"ICGC","joint_high","Clinical + ESTIMATE stromal",118,115,72,69,41,49
+"ICGC","joint_high","Clinical + MCP fibroblast",118,115,72,69,41,49
+"ICGC","HF_z","Clinical",118,115,118,115,64,3
+"ICGC","HF_z","Clinical + ESTIMATE stromal",118,115,118,115,64,3
+"ICGC","HF_z","Clinical + MCP fibroblast",118,115,118,115,64,3
+"ICGC","HS_z","Clinical",118,115,118,115,64,3
+"ICGC","HS_z","Clinical + ESTIMATE stromal",118,115,118,115,64,3
+"ICGC","HS_z","Clinical + MCP fibroblast",118,115,118,115,64,3
+"ICGC","FS_z","Clinical",118,115,118,115,64,3
+"ICGC","FS_z","Clinical + ESTIMATE stromal",118,115,118,115,64,3
+"ICGC","FS_z","Clinical + MCP fibroblast",118,115,118,115,64,3
+"EMTAB","joint_high","Clinical",76,76,51,51,34,25
+"EMTAB","joint_high","Clinical + ESTIMATE stromal",76,76,51,51,34,25
+"EMTAB","joint_high","Clinical + MCP fibroblast",76,76,51,51,34,25
+"EMTAB","HF_z","Clinical",76,76,76,76,51,0
+"EMTAB","HF_z","Clinical + ESTIMATE stromal",76,76,76,76,51,0
+"EMTAB","HF_z","Clinical + MCP fibroblast",76,76,76,76,51,0
+"EMTAB","HS_z","Clinical",76,76,76,76,51,0
+"EMTAB","HS_z","Clinical + ESTIMATE stromal",76,76,76,76,51,0
+"EMTAB","HS_z","Clinical + MCP fibroblast",76,76,76,76,51,0
+"EMTAB","FS_z","Clinical",76,76,76,76,51,0
+"EMTAB","FS_z","Clinical + ESTIMATE stromal",76,76,76,76,51,0
+"EMTAB","FS_z","Clinical + MCP fibroblast",76,76,76,76,51,0
+"TCGA","joint_high","Clinical",35,35,23,23,10,12
+"TCGA","joint_high","Clinical + ESTIMATE stromal",35,35,23,23,10,12
+"TCGA","joint_high","Clinical + MCP fibroblast",35,35,23,23,10,12
+"TCGA","HF_z","Clinical",35,35,35,35,18,0
+"TCGA","HF_z","Clinical + ESTIMATE stromal",35,35,35,35,18,0
+"TCGA","HF_z","Clinical + MCP fibroblast",35,35,35,35,18,0
+"TCGA","HS_z","Clinical",35,35,35,35,18,0
+"TCGA","HS_z","Clinical + ESTIMATE stromal",35,35,35,35,18,0
+"TCGA","HS_z","Clinical + MCP fibroblast",35,35,35,35,18,0
+"TCGA","FS_z","Clinical",35,35,35,35,18,0
+"TCGA","FS_z","Clinical + ESTIMATE stromal",35,35,35,35,18,0
+"TCGA","FS_z","Clinical + MCP fibroblast",35,35,35,35,18,0

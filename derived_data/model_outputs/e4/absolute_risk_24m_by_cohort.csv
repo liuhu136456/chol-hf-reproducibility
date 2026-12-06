@@ -1,0 +1,4 @@
+"cohort","horizon_months","n","events","joint_high_n","joint_high_events","joint_low_n","joint_low_events","risk_joint_high","risk_joint_low","risk_difference","rd_ci_lower","rd_ci_upper","number_needed_to_harm","reverse_km_median_follow_up_joint_high","reverse_km_median_follow_up_joint_low"
+"ICGC",24,69,41,34,22,35,19,0.725265165456553,0.372835640094697,0.352429525361856,0.113548373923243,0.591310676800469,2.83744671781756,"Not reached before 36 months","Not reached before 36 months"
+"EMTAB",24,51,34,25,16,26,18,0.522678571428572,0.157190635451505,0.365487935977067,0.112341962112233,0.6186339098419,2.73606842131924,"Not reached before 36 months","Not reached before 36 months"
+"TCGA",24,23,10,12,5,11,5,0.376623376623377,0.125,0.251623376623377,0,0.624394000614114,3.97419354838709,"Not reached before 36 months","Not reached before 36 months"

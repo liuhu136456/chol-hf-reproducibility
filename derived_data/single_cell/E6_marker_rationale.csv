@@ -1,0 +1,7 @@
+compartment,canonical_markers,supported_interpretation
+Epithelial,EPCAM;KRT19;KRT7;KRT18;SOX9,Epithelial-lineage cells. Tumor-derived cells cannot be called malignant without CNV inference or pathology linkage.
+Fibroblast/CAF-like,COL1A1;COL1A2;ACTA2;FAP;PDGFRB;DCN,Fibroblast lineage with CAF-like marker expression. Origin from tumor versus adjacent tissue and activation state are not independently confirmed.
+Myeloid,CD68;CD14;LYZ;ITGAX;C1QA,Myeloid-lineage cells.
+Endothelial,PECAM1;VWF;KDR,Endothelial-lineage cells.
+T/NK,CD3D;CD3E;CD8A;NKG7,T and NK lineage cells.
+B/plasma,MS4A1;MZB1;IGHG1,B and plasma cells.

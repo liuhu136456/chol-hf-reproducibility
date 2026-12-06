@@ -1,0 +1,170 @@
+"cohort","horizon_months","period","exposure_id","adjustment","n","total_events","period_events","exposed_events","reference_events","events_per_parameter","estimate_status","sparse_period","sparse_exposure_group","low_events_per_parameter","sparse_model"
+"ICGC",12,"early","joint_high","Clinical",69,41,19,13,6,3.8,"Sparse but estimable",FALSE,TRUE,TRUE,TRUE
+"ICGC",12,"late","joint_high","Clinical",69,41,22,9,13,4.4,"Sparse but estimable",FALSE,TRUE,TRUE,TRUE
+"EMTAB",12,"early","joint_high","Clinical",51,34,9,8,1,3,"Sparse but estimable",TRUE,TRUE,TRUE,TRUE
+"EMTAB",12,"late","joint_high","Clinical",51,34,25,8,17,8.333333,"Sparse but estimable",FALSE,TRUE,TRUE,TRUE
+"TCGA",12,"early","joint_high","Clinical",23,10,3,3,0,NA,"Not estimable: zero events in at least one exposure group",TRUE,TRUE,NA,TRUE
+"TCGA",12,"late","joint_high","Clinical",23,10,7,2,5,2.333333,"Sparse but estimable",TRUE,TRUE,TRUE,TRUE
+"ICGC",18,"early","joint_high","Clinical",69,41,28,19,9,5.6,"Sparse but estimable",FALSE,TRUE,TRUE,TRUE
+"ICGC",18,"late","joint_high","Clinical",69,41,13,3,10,2.6,"Sparse but estimable",FALSE,TRUE,TRUE,TRUE
+"EMTAB",18,"early","joint_high","Clinical",51,34,12,10,2,4,"Sparse but estimable",FALSE,TRUE,TRUE,TRUE
+"EMTAB",18,"late","joint_high","Clinical",51,34,22,6,16,7.333333,"Sparse but estimable",FALSE,TRUE,TRUE,TRUE
+"TCGA",18,"early","joint_high","Clinical",23,10,4,4,0,NA,"Not estimable: zero events in at least one exposure group",TRUE,TRUE,NA,TRUE
+"TCGA",18,"late","joint_high","Clinical",23,10,6,1,5,2,"Sparse but estimable",TRUE,TRUE,TRUE,TRUE
+"ICGC",24,"early","joint_high","Clinical",69,41,33,21,12,6.6,"Estimable",FALSE,FALSE,TRUE,TRUE
+"ICGC",24,"late","joint_high","Clinical",69,41,8,1,7,1.6,"Unstable estimate excluded from pooling",TRUE,TRUE,TRUE,TRUE
+"EMTAB",24,"early","joint_high","Clinical",51,34,16,12,4,5.333333,"Sparse but estimable",FALSE,TRUE,TRUE,TRUE
+"EMTAB",24,"late","joint_high","Clinical",51,34,18,4,14,6,"Sparse but estimable",FALSE,TRUE,TRUE,TRUE
+"TCGA",24,"early","joint_high","Clinical",23,10,5,4,1,1.666667,"Sparse but estimable",TRUE,TRUE,TRUE,TRUE
+"TCGA",24,"late","joint_high","Clinical",23,10,5,1,4,1.666667,"Sparse but estimable",TRUE,TRUE,TRUE,TRUE
+"ICGC",30,"early","joint_high","Clinical",69,41,35,21,14,7,"Estimable",FALSE,FALSE,TRUE,TRUE
+"ICGC",30,"late","joint_high","Clinical",69,41,6,1,5,1.2,"Unstable estimate excluded from pooling",TRUE,TRUE,TRUE,TRUE
+"EMTAB",30,"early","joint_high","Clinical",51,34,19,13,6,6.333333,"Sparse but estimable",FALSE,TRUE,TRUE,TRUE
+"EMTAB",30,"late","joint_high","Clinical",51,34,15,3,12,5,"Sparse but estimable",FALSE,TRUE,TRUE,TRUE
+"TCGA",30,"early","joint_high","Clinical",23,10,6,5,1,2,"Sparse but estimable",TRUE,TRUE,TRUE,TRUE
+"TCGA",30,"late","joint_high","Clinical",23,10,4,0,4,NA,"Not estimable: zero events in at least one exposure group",TRUE,TRUE,NA,TRUE
+"ICGC",36,"early","joint_high","Clinical",69,41,36,21,15,7.2,"Estimable",FALSE,FALSE,TRUE,TRUE
+"ICGC",36,"late","joint_high","Clinical",69,41,5,1,4,1,"Unstable estimate excluded from pooling",TRUE,TRUE,TRUE,TRUE
+"EMTAB",36,"early","joint_high","Clinical",51,34,20,13,7,6.666667,"Sparse but estimable",FALSE,TRUE,TRUE,TRUE
+"EMTAB",36,"late","joint_high","Clinical",51,34,14,3,11,4.666667,"Sparse but estimable",FALSE,TRUE,TRUE,TRUE
+"TCGA",36,"early","joint_high","Clinical",23,10,7,5,2,2.333333,"Sparse but estimable",TRUE,TRUE,TRUE,TRUE
+"TCGA",36,"late","joint_high","Clinical",23,10,3,0,3,NA,"Not estimable: zero events in at least one exposure group",TRUE,TRUE,NA,TRUE
+"ICGC",12,"early","HF_z","Clinical",115,64,32,NA,NA,6.4,"Estimable",FALSE,FALSE,TRUE,TRUE
+"ICGC",12,"late","HF_z","Clinical",115,64,32,NA,NA,6.4,"Estimable",FALSE,FALSE,TRUE,TRUE
+"EMTAB",12,"early","HF_z","Clinical",76,51,17,NA,NA,5.666667,"Estimable",FALSE,FALSE,TRUE,TRUE
+"EMTAB",12,"late","HF_z","Clinical",76,51,34,NA,NA,11.333333,"Estimable",FALSE,FALSE,FALSE,FALSE
+"TCGA",12,"early","HF_z","Clinical",35,18,7,NA,NA,2.333333,"Sparse but estimable",TRUE,FALSE,TRUE,TRUE
+"TCGA",12,"late","HF_z","Clinical",35,18,11,NA,NA,3.666667,"Estimable",FALSE,FALSE,TRUE,TRUE
+"ICGC",18,"early","HF_z","Clinical",115,64,45,NA,NA,9,"Estimable",FALSE,FALSE,TRUE,TRUE
+"ICGC",18,"late","HF_z","Clinical",115,64,19,NA,NA,3.8,"Estimable",FALSE,FALSE,TRUE,TRUE
+"EMTAB",18,"early","HF_z","Clinical",76,51,24,NA,NA,8,"Estimable",FALSE,FALSE,TRUE,TRUE
+"EMTAB",18,"late","HF_z","Clinical",76,51,27,NA,NA,9,"Estimable",FALSE,FALSE,TRUE,TRUE
+"TCGA",18,"early","HF_z","Clinical",35,18,9,NA,NA,3,"Sparse but estimable",TRUE,FALSE,TRUE,TRUE
+"TCGA",18,"late","HF_z","Clinical",35,18,9,NA,NA,3,"Sparse but estimable",TRUE,FALSE,TRUE,TRUE
+"ICGC",24,"early","HF_z","Clinical",115,64,53,NA,NA,10.6,"Estimable",FALSE,FALSE,FALSE,FALSE
+"ICGC",24,"late","HF_z","Clinical",115,64,11,NA,NA,2.2,"Estimable",FALSE,FALSE,TRUE,TRUE
+"EMTAB",24,"early","HF_z","Clinical",76,51,29,NA,NA,9.666667,"Estimable",FALSE,FALSE,TRUE,TRUE
+"EMTAB",24,"late","HF_z","Clinical",76,51,22,NA,NA,7.333333,"Estimable",FALSE,FALSE,TRUE,TRUE
+"TCGA",24,"early","HF_z","Clinical",35,18,13,NA,NA,4.333333,"Estimable",FALSE,FALSE,TRUE,TRUE
+"TCGA",24,"late","HF_z","Clinical",35,18,5,NA,NA,1.666667,"Sparse but estimable",TRUE,FALSE,TRUE,TRUE
+"ICGC",30,"early","HF_z","Clinical",115,64,56,NA,NA,11.2,"Estimable",FALSE,FALSE,FALSE,FALSE
+"ICGC",30,"late","HF_z","Clinical",115,64,8,NA,NA,1.6,"Sparse but estimable",TRUE,FALSE,TRUE,TRUE
+"EMTAB",30,"early","HF_z","Clinical",76,51,33,NA,NA,11,"Estimable",FALSE,FALSE,FALSE,FALSE
+"EMTAB",30,"late","HF_z","Clinical",76,51,18,NA,NA,6,"Estimable",FALSE,FALSE,TRUE,TRUE
+"TCGA",30,"early","HF_z","Clinical",35,18,14,NA,NA,4.666667,"Estimable",FALSE,FALSE,TRUE,TRUE
+"TCGA",30,"late","HF_z","Clinical",35,18,4,NA,NA,1.333333,"Sparse but estimable",TRUE,FALSE,TRUE,TRUE
+"ICGC",36,"early","HF_z","Clinical",115,64,57,NA,NA,11.4,"Estimable",FALSE,FALSE,FALSE,FALSE
+"ICGC",36,"late","HF_z","Clinical",115,64,7,NA,NA,1.4,"Sparse but estimable",TRUE,FALSE,TRUE,TRUE
+"EMTAB",36,"early","HF_z","Clinical",76,51,34,NA,NA,11.333333,"Estimable",FALSE,FALSE,FALSE,FALSE
+"EMTAB",36,"late","HF_z","Clinical",76,51,17,NA,NA,5.666667,"Estimable",FALSE,FALSE,TRUE,TRUE
+"TCGA",36,"early","HF_z","Clinical",35,18,15,NA,NA,5,"Estimable",FALSE,FALSE,TRUE,TRUE
+"TCGA",36,"late","HF_z","Clinical",35,18,3,NA,NA,1,"Sparse but estimable",TRUE,FALSE,TRUE,TRUE
+"ICGC",12,"early","HS_z","Clinical",115,64,32,NA,NA,6.4,"Estimable",FALSE,FALSE,TRUE,TRUE
+"ICGC",12,"late","HS_z","Clinical",115,64,32,NA,NA,6.4,"Estimable",FALSE,FALSE,TRUE,TRUE
+"EMTAB",12,"early","HS_z","Clinical",76,51,17,NA,NA,5.666667,"Estimable",FALSE,FALSE,TRUE,TRUE
+"EMTAB",12,"late","HS_z","Clinical",76,51,34,NA,NA,11.333333,"Estimable",FALSE,FALSE,FALSE,FALSE
+"TCGA",12,"early","HS_z","Clinical",35,18,7,NA,NA,2.333333,"Sparse but estimable",TRUE,FALSE,TRUE,TRUE
+"TCGA",12,"late","HS_z","Clinical",35,18,11,NA,NA,3.666667,"Estimable",FALSE,FALSE,TRUE,TRUE
+"ICGC",18,"early","HS_z","Clinical",115,64,45,NA,NA,9,"Estimable",FALSE,FALSE,TRUE,TRUE
+"ICGC",18,"late","HS_z","Clinical",115,64,19,NA,NA,3.8,"Estimable",FALSE,FALSE,TRUE,TRUE
+"EMTAB",18,"early","HS_z","Clinical",76,51,24,NA,NA,8,"Estimable",FALSE,FALSE,TRUE,TRUE
+"EMTAB",18,"late","HS_z","Clinical",76,51,27,NA,NA,9,"Estimable",FALSE,FALSE,TRUE,TRUE
+"TCGA",18,"early","HS_z","Clinical",35,18,9,NA,NA,3,"Sparse but estimable",TRUE,FALSE,TRUE,TRUE
+"TCGA",18,"late","HS_z","Clinical",35,18,9,NA,NA,3,"Sparse but estimable",TRUE,FALSE,TRUE,TRUE
+"ICGC",24,"early","HS_z","Clinical",115,64,53,NA,NA,10.6,"Estimable",FALSE,FALSE,FALSE,FALSE
+"ICGC",24,"late","HS_z","Clinical",115,64,11,NA,NA,2.2,"Estimable",FALSE,FALSE,TRUE,TRUE
+"EMTAB",24,"early","HS_z","Clinical",76,51,29,NA,NA,9.666667,"Estimable",FALSE,FALSE,TRUE,TRUE
+"EMTAB",24,"late","HS_z","Clinical",76,51,22,NA,NA,7.333333,"Estimable",FALSE,FALSE,TRUE,TRUE
+"TCGA",24,"early","HS_z","Clinical",35,18,13,NA,NA,4.333333,"Estimable",FALSE,FALSE,TRUE,TRUE
+"TCGA",24,"late","HS_z","Clinical",35,18,5,NA,NA,1.666667,"Sparse but estimable",TRUE,FALSE,TRUE,TRUE
+"ICGC",30,"early","HS_z","Clinical",115,64,56,NA,NA,11.2,"Estimable",FALSE,FALSE,FALSE,FALSE
+"ICGC",30,"late","HS_z","Clinical",115,64,8,NA,NA,1.6,"Sparse but estimable",TRUE,FALSE,TRUE,TRUE
+"EMTAB",30,"early","HS_z","Clinical",76,51,33,NA,NA,11,"Estimable",FALSE,FALSE,FALSE,FALSE
+"EMTAB",30,"late","HS_z","Clinical",76,51,18,NA,NA,6,"Estimable",FALSE,FALSE,TRUE,TRUE
+"TCGA",30,"early","HS_z","Clinical",35,18,14,NA,NA,4.666667,"Estimable",FALSE,FALSE,TRUE,TRUE
+"TCGA",30,"late","HS_z","Clinical",35,18,4,NA,NA,1.333333,"Sparse but estimable",TRUE,FALSE,TRUE,TRUE
+"ICGC",36,"early","HS_z","Clinical",115,64,57,NA,NA,11.4,"Estimable",FALSE,FALSE,FALSE,FALSE
+"ICGC",36,"late","HS_z","Clinical",115,64,7,NA,NA,1.4,"Sparse but estimable",TRUE,FALSE,TRUE,TRUE
+"EMTAB",36,"early","HS_z","Clinical",76,51,34,NA,NA,11.333333,"Estimable",FALSE,FALSE,FALSE,FALSE
+"EMTAB",36,"late","HS_z","Clinical",76,51,17,NA,NA,5.666667,"Estimable",FALSE,FALSE,TRUE,TRUE
+"TCGA",36,"early","HS_z","Clinical",35,18,15,NA,NA,5,"Estimable",FALSE,FALSE,TRUE,TRUE
+"TCGA",36,"late","HS_z","Clinical",35,18,3,NA,NA,1,"Sparse but estimable",TRUE,FALSE,TRUE,TRUE
+"ICGC",12,"early","FS_z","Clinical",115,64,32,NA,NA,6.4,"Estimable",FALSE,FALSE,TRUE,TRUE
+"ICGC",12,"late","FS_z","Clinical",115,64,32,NA,NA,6.4,"Estimable",FALSE,FALSE,TRUE,TRUE
+"EMTAB",12,"early","FS_z","Clinical",76,51,17,NA,NA,5.666667,"Estimable",FALSE,FALSE,TRUE,TRUE
+"EMTAB",12,"late","FS_z","Clinical",76,51,34,NA,NA,11.333333,"Estimable",FALSE,FALSE,FALSE,FALSE
+"TCGA",12,"early","FS_z","Clinical",35,18,7,NA,NA,2.333333,"Sparse but estimable",TRUE,FALSE,TRUE,TRUE
+"TCGA",12,"late","FS_z","Clinical",35,18,11,NA,NA,3.666667,"Estimable",FALSE,FALSE,TRUE,TRUE
+"ICGC",18,"early","FS_z","Clinical",115,64,45,NA,NA,9,"Estimable",FALSE,FALSE,TRUE,TRUE
+"ICGC",18,"late","FS_z","Clinical",115,64,19,NA,NA,3.8,"Estimable",FALSE,FALSE,TRUE,TRUE
+"EMTAB",18,"early","FS_z","Clinical",76,51,24,NA,NA,8,"Estimable",FALSE,FALSE,TRUE,TRUE
+"EMTAB",18,"late","FS_z","Clinical",76,51,27,NA,NA,9,"Estimable",FALSE,FALSE,TRUE,TRUE
+"TCGA",18,"early","FS_z","Clinical",35,18,9,NA,NA,3,"Sparse but estimable",TRUE,FALSE,TRUE,TRUE
+"TCGA",18,"late","FS_z","Clinical",35,18,9,NA,NA,3,"Sparse but estimable",TRUE,FALSE,TRUE,TRUE
+"ICGC",24,"early","FS_z","Clinical",115,64,53,NA,NA,10.6,"Estimable",FALSE,FALSE,FALSE,FALSE
+"ICGC",24,"late","FS_z","Clinical",115,64,11,NA,NA,2.2,"Estimable",FALSE,FALSE,TRUE,TRUE
+"EMTAB",24,"early","FS_z","Clinical",76,51,29,NA,NA,9.666667,"Estimable",FALSE,FALSE,TRUE,TRUE
+"EMTAB",24,"late","FS_z","Clinical",76,51,22,NA,NA,7.333333,"Estimable",FALSE,FALSE,TRUE,TRUE
+"TCGA",24,"early","FS_z","Clinical",35,18,13,NA,NA,4.333333,"Estimable",FALSE,FALSE,TRUE,TRUE
+"TCGA",24,"late","FS_z","Clinical",35,18,5,NA,NA,1.666667,"Sparse but estimable",TRUE,FALSE,TRUE,TRUE
+"ICGC",30,"early","FS_z","Clinical",115,64,56,NA,NA,11.2,"Estimable",FALSE,FALSE,FALSE,FALSE
+"ICGC",30,"late","FS_z","Clinical",115,64,8,NA,NA,1.6,"Sparse but estimable",TRUE,FALSE,TRUE,TRUE
+"EMTAB",30,"early","FS_z","Clinical",76,51,33,NA,NA,11,"Estimable",FALSE,FALSE,FALSE,FALSE
+"EMTAB",30,"late","FS_z","Clinical",76,51,18,NA,NA,6,"Estimable",FALSE,FALSE,TRUE,TRUE
+"TCGA",30,"early","FS_z","Clinical",35,18,14,NA,NA,4.666667,"Estimable",FALSE,FALSE,TRUE,TRUE
+"TCGA",30,"late","FS_z","Clinical",35,18,4,NA,NA,1.333333,"Sparse but estimable",TRUE,FALSE,TRUE,TRUE
+"ICGC",36,"early","FS_z","Clinical",115,64,57,NA,NA,11.4,"Estimable",FALSE,FALSE,FALSE,FALSE
+"ICGC",36,"late","FS_z","Clinical",115,64,7,NA,NA,1.4,"Sparse but estimable",TRUE,FALSE,TRUE,TRUE
+"EMTAB",36,"early","FS_z","Clinical",76,51,34,NA,NA,11.333333,"Estimable",FALSE,FALSE,FALSE,FALSE
+"EMTAB",36,"late","FS_z","Clinical",76,51,17,NA,NA,5.666667,"Estimable",FALSE,FALSE,TRUE,TRUE
+"TCGA",36,"early","FS_z","Clinical",35,18,15,NA,NA,5,"Estimable",FALSE,FALSE,TRUE,TRUE
+"TCGA",36,"late","FS_z","Clinical",35,18,3,NA,NA,NA,"Not estimable: exp overflow due to covariates
+",TRUE,FALSE,NA,TRUE
+"ICGC",24,"early","joint_high","Clinical + ESTIMATE stromal",69,41,33,21,12,5.5,"Estimable",FALSE,FALSE,TRUE,TRUE
+"ICGC",24,"late","joint_high","Clinical + ESTIMATE stromal",69,41,8,1,7,1.333333,"Unstable estimate excluded from pooling",TRUE,TRUE,TRUE,TRUE
+"EMTAB",24,"early","joint_high","Clinical + ESTIMATE stromal",51,34,16,12,4,4,"Sparse but estimable",FALSE,TRUE,TRUE,TRUE
+"EMTAB",24,"late","joint_high","Clinical + ESTIMATE stromal",51,34,18,4,14,4.5,"Sparse but estimable",FALSE,TRUE,TRUE,TRUE
+"TCGA",24,"early","joint_high","Clinical + ESTIMATE stromal",23,10,5,4,1,1.25,"Sparse but estimable",TRUE,TRUE,TRUE,TRUE
+"TCGA",24,"late","joint_high","Clinical + ESTIMATE stromal",23,10,5,1,4,1.25,"Sparse but estimable",TRUE,TRUE,TRUE,TRUE
+"ICGC",24,"early","HF_z","Clinical + ESTIMATE stromal",115,64,53,NA,NA,8.833333,"Estimable",FALSE,FALSE,TRUE,TRUE
+"ICGC",24,"late","HF_z","Clinical + ESTIMATE stromal",115,64,11,NA,NA,1.833333,"Estimable",FALSE,FALSE,TRUE,TRUE
+"EMTAB",24,"early","HF_z","Clinical + ESTIMATE stromal",76,51,29,NA,NA,7.25,"Estimable",FALSE,FALSE,TRUE,TRUE
+"EMTAB",24,"late","HF_z","Clinical + ESTIMATE stromal",76,51,22,NA,NA,5.5,"Estimable",FALSE,FALSE,TRUE,TRUE
+"TCGA",24,"early","HF_z","Clinical + ESTIMATE stromal",35,18,13,NA,NA,3.25,"Estimable",FALSE,FALSE,TRUE,TRUE
+"TCGA",24,"late","HF_z","Clinical + ESTIMATE stromal",35,18,5,NA,NA,1.25,"Sparse but estimable",TRUE,FALSE,TRUE,TRUE
+"ICGC",24,"early","HS_z","Clinical + ESTIMATE stromal",115,64,53,NA,NA,8.833333,"Estimable",FALSE,FALSE,TRUE,TRUE
+"ICGC",24,"late","HS_z","Clinical + ESTIMATE stromal",115,64,11,NA,NA,1.833333,"Estimable",FALSE,FALSE,TRUE,TRUE
+"EMTAB",24,"early","HS_z","Clinical + ESTIMATE stromal",76,51,29,NA,NA,7.25,"Estimable",FALSE,FALSE,TRUE,TRUE
+"EMTAB",24,"late","HS_z","Clinical + ESTIMATE stromal",76,51,22,NA,NA,5.5,"Estimable",FALSE,FALSE,TRUE,TRUE
+"TCGA",24,"early","HS_z","Clinical + ESTIMATE stromal",35,18,13,NA,NA,3.25,"Estimable",FALSE,FALSE,TRUE,TRUE
+"TCGA",24,"late","HS_z","Clinical + ESTIMATE stromal",35,18,5,NA,NA,1.25,"Sparse but estimable",TRUE,FALSE,TRUE,TRUE
+"ICGC",24,"early","FS_z","Clinical + ESTIMATE stromal",115,64,53,NA,NA,8.833333,"Estimable",FALSE,FALSE,TRUE,TRUE
+"ICGC",24,"late","FS_z","Clinical + ESTIMATE stromal",115,64,11,NA,NA,1.833333,"Estimable",FALSE,FALSE,TRUE,TRUE
+"EMTAB",24,"early","FS_z","Clinical + ESTIMATE stromal",76,51,29,NA,NA,7.25,"Estimable",FALSE,FALSE,TRUE,TRUE
+"EMTAB",24,"late","FS_z","Clinical + ESTIMATE stromal",76,51,22,NA,NA,5.5,"Estimable",FALSE,FALSE,TRUE,TRUE
+"TCGA",24,"early","FS_z","Clinical + ESTIMATE stromal",35,18,13,NA,NA,3.25,"Estimable",FALSE,FALSE,TRUE,TRUE
+"TCGA",24,"late","FS_z","Clinical + ESTIMATE stromal",35,18,5,NA,NA,1.25,"Sparse but estimable",TRUE,FALSE,TRUE,TRUE
+"ICGC",24,"early","joint_high","Clinical + MCP fibroblast",69,41,33,21,12,5.5,"Estimable",FALSE,FALSE,TRUE,TRUE
+"ICGC",24,"late","joint_high","Clinical + MCP fibroblast",69,41,8,1,7,1.333333,"Unstable estimate excluded from pooling",TRUE,TRUE,TRUE,TRUE
+"EMTAB",24,"early","joint_high","Clinical + MCP fibroblast",51,34,16,12,4,4,"Sparse but estimable",FALSE,TRUE,TRUE,TRUE
+"EMTAB",24,"late","joint_high","Clinical + MCP fibroblast",51,34,18,4,14,4.5,"Sparse but estimable",FALSE,TRUE,TRUE,TRUE
+"TCGA",24,"early","joint_high","Clinical + MCP fibroblast",23,10,5,4,1,1.25,"Sparse but estimable",TRUE,TRUE,TRUE,TRUE
+"TCGA",24,"late","joint_high","Clinical + MCP fibroblast",23,10,5,1,4,1.25,"Sparse but estimable",TRUE,TRUE,TRUE,TRUE
+"ICGC",24,"early","HF_z","Clinical + MCP fibroblast",115,64,53,NA,NA,8.833333,"Estimable",FALSE,FALSE,TRUE,TRUE
+"ICGC",24,"late","HF_z","Clinical + MCP fibroblast",115,64,11,NA,NA,1.833333,"Estimable",FALSE,FALSE,TRUE,TRUE
+"EMTAB",24,"early","HF_z","Clinical + MCP fibroblast",76,51,29,NA,NA,7.25,"Estimable",FALSE,FALSE,TRUE,TRUE
+"EMTAB",24,"late","HF_z","Clinical + MCP fibroblast",76,51,22,NA,NA,5.5,"Estimable",FALSE,FALSE,TRUE,TRUE
+"TCGA",24,"early","HF_z","Clinical + MCP fibroblast",35,18,13,NA,NA,3.25,"Estimable",FALSE,FALSE,TRUE,TRUE
+"TCGA",24,"late","HF_z","Clinical + MCP fibroblast",35,18,5,NA,NA,1.25,"Sparse but estimable",TRUE,FALSE,TRUE,TRUE
+"ICGC",24,"early","HS_z","Clinical + MCP fibroblast",115,64,53,NA,NA,8.833333,"Estimable",FALSE,FALSE,TRUE,TRUE
+"ICGC",24,"late","HS_z","Clinical + MCP fibroblast",115,64,11,NA,NA,1.833333,"Estimable",FALSE,FALSE,TRUE,TRUE
+"EMTAB",24,"early","HS_z","Clinical + MCP fibroblast",76,51,29,NA,NA,7.25,"Estimable",FALSE,FALSE,TRUE,TRUE
+"EMTAB",24,"late","HS_z","Clinical + MCP fibroblast",76,51,22,NA,NA,5.5,"Estimable",FALSE,FALSE,TRUE,TRUE
+"TCGA",24,"early","HS_z","Clinical + MCP fibroblast",35,18,13,NA,NA,3.25,"Estimable",FALSE,FALSE,TRUE,TRUE
+"TCGA",24,"late","HS_z","Clinical + MCP fibroblast",35,18,5,NA,NA,1.25,"Sparse but estimable",TRUE,FALSE,TRUE,TRUE
+"ICGC",24,"early","FS_z","Clinical + MCP fibroblast",115,64,53,NA,NA,8.833333,"Estimable",FALSE,FALSE,TRUE,TRUE
+"ICGC",24,"late","FS_z","Clinical + MCP fibroblast",115,64,11,NA,NA,1.833333,"Estimable",FALSE,FALSE,TRUE,TRUE
+"EMTAB",24,"early","FS_z","Clinical + MCP fibroblast",76,51,29,NA,NA,7.25,"Estimable",FALSE,FALSE,TRUE,TRUE
+"EMTAB",24,"late","FS_z","Clinical + MCP fibroblast",76,51,22,NA,NA,5.5,"Estimable",FALSE,FALSE,TRUE,TRUE
+"TCGA",24,"early","FS_z","Clinical + MCP fibroblast",35,18,13,NA,NA,3.25,"Estimable",FALSE,FALSE,TRUE,TRUE
+"TCGA",24,"late","FS_z","Clinical + MCP fibroblast",35,18,5,NA,NA,1.25,"Sparse but estimable",TRUE,FALSE,TRUE,TRUE

@@ -1,0 +1,28 @@
+{
+  "release": "IMBIO-D-26-01834_reproducibility_code_v1.0.0",
+  "status": "PASS",
+  "file_count": 150,
+  "total_bytes": 4787171,
+  "category_counts": {
+    "curated_R_analysis_code": 31,
+    "documentation": 13,
+    "gene_sets": 19,
+    "model_outputs": 58,
+    "patient_scores": 7,
+    "references": 1,
+    "sample_mappings": 6,
+    "single_cell_outputs": 15
+  },
+  "curated_r_files": 31,
+  "python_prerequisites_included": false,
+  "manuscript_table_copies_included": false,
+  "gdsc_source_tables_included": false,
+  "figures_included": false,
+  "provenance_snapshots_included": false,
+  "source_manifest_included": false,
+  "sha256_file_included": false,
+  "email_addresses_found": 0,
+  "email_hits": [],
+  "max_file_bytes": 2690916,
+  "required_sections_present": true
+}

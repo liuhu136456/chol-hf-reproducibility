@@ -1,0 +1,4 @@
+"cohort","documented_origin","evidence","manuscript_wording"
+"ICGC","Not explicitly stated in the public clinical table or reviewed main text","GSE89749 public clinical file labels age at surgery and reports OS in days but does not define the OS index date; main article methods reviewed did not state it.","State that the origin was not explicitly documented; do not assert surgery."
+"EMTAB","ICC diagnosis","Job et al. supplementary methods: overall survival time was calculated from the time of ICC diagnosis.","Use diagnosis as the index date."
+"TCGA","Initial pathologic diagnosis","GDC defines days_to_death and days_to_last_follow_up relative to the index date; days_to_diagnosis was 0 for all included patients.","Use initial pathologic diagnosis as the index date."

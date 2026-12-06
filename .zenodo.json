@@ -1,0 +1,47 @@
+{
+  "title": "Reproducibility archive for jointly high hypoxia- and ferroptosis-related transcription in cholangiocarcinoma",
+  "description": "Curated R analysis code, final gene sets, sample mappings, patient-level scores and model outputs for manuscript IMBIO-D-26-01834. The study is an associative reanalysis of public data. Code is MIT-licensed; derived tabular data are CC BY 4.0.",
+  "creators": [
+    {
+      "name": "Liu, Hu",
+      "affiliation": "Shanghai Mengchao Cancer Hospital, Shanghai University"
+    },
+    {
+      "name": "Zhao, Xiangning",
+      "affiliation": "Shanghai Mengchao Cancer Hospital, Shanghai University"
+    },
+    {
+      "name": "Yang, Lixue",
+      "affiliation": "Shanghai Mengchao Cancer Hospital, Shanghai University"
+    },
+    {
+      "name": "Le, Yi",
+      "affiliation": "Shanghai Mengchao Cancer Hospital, Shanghai University"
+    },
+    {
+      "name": "An, Liang",
+      "affiliation": "Shanghai Mengchao Cancer Hospital, Shanghai University"
+    },
+    {
+      "name": "Zhang, Yangfan",
+      "affiliation": "Shanghai Mengchao Cancer Hospital, Shanghai University"
+    },
+    {
+      "name": "Xue, Hui",
+      "affiliation": "Shanghai Mengchao Cancer Hospital, Shanghai University"
+    }
+  ],
+  "keywords": [
+    "cholangiocarcinoma",
+    "hypoxia",
+    "ferroptosis",
+    "tumor microenvironment",
+    "single-cell RNA sequencing",
+    "reproducibility"
+  ],
+  "license": "cc-by-4.0",
+  "upload_type": "software",
+  "publication_date": "2026-12-06",
+  "version": "1.0.0",
+  "notes": "Code is licensed under MIT; derived tabular data are licensed under CC BY 4.0."
+}
